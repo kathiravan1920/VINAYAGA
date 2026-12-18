@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: package.json
+          cache-dependency-path: "dist": "electron-builder --win"
       - name: Install dependencies
         run: npm install
       - name: Build installer
