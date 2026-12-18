@@ -1,0 +1,21 @@
+{
+  "name": "vinayaga-traders-billing",
+  "version": "1.0.0",
+  "description": "Billing and inventory software for VINAYAGA TRADERS",
+  "author": "Vinayaga Traders",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.vinayagatraders.billing",
+    "productName": "Vinayaga Traders Billing",
+    "files": ["main.js", "index.html"],
+    "win": { "target": "nsis" }
+  }
+}
